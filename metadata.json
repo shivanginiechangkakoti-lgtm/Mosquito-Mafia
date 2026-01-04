@@ -1,0 +1,7 @@
+{
+  "name": "Mosquito Mafia AR",
+  "description": "An augmented reality mosquito hunting game using hand tracking.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
